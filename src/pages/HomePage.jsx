@@ -55,7 +55,7 @@ function Manifesto() {
 function About() {
   return (
     <section className="about section-wrap" id="about" aria-labelledby="about-title">
-      <SectionLabel number="01" note="HEO JI YOU · 허지유">ABOUT ME</SectionLabel>
+      <SectionLabel number="01" note="HEO JIYOU · 허지유">ABOUT ME</SectionLabel>
       <div className="about-grid">
         <div className="about-copy">
           <h2 id="about-title">BEHIND<br />THE <em>VISION.</em></h2>
@@ -63,7 +63,7 @@ function About() {
           <p>저는 단순히 제품을 홍보하는 것을 넘어 브랜드만의 정체성과 스토리를 사람들에게 전달하는 일에 관심이 있습니다.</p>
           <p>창의적인 아이디어와 전략적인 사고를 바탕으로 사람들의 기억에 남는 브랜드 경험을 만드는 것이 저의 목표입니다.</p>
           <blockquote>“I believe great brands are not simply seen. They are remembered, experienced, and felt.”</blockquote>
-          <div className="about-signoff"><span>HEO JI YOU · 허지유</span><span>18 — ALWAYS IN PROGRESS</span></div>
+          <div className="about-signoff"><span>HEO JIYOU · 허지유</span><span>18 — ALWAYS IN PROGRESS</span></div>
         </div>
         <div className="profile-placeholder" role="img" aria-label="Profile photo placeholder. A personal photo will be added later.">
           <span className="placeholder-corner corner-tl" />
@@ -307,7 +307,7 @@ function Contact() {
   return (
     <section className="contact" id="contact" aria-labelledby="contact-title">
       <div className="contact-inner">
-        <SectionLabel number="11" note="HEO JI YOU · 허지유">LET’S CONNECT</SectionLabel>
+        <SectionLabel number="11" note="HEO JIYOU · 허지유">LET’S CONNECT</SectionLabel>
         <h2 id="contact-title">LET’S CREATE<br />SOMETHING<br /><em>EXTRAORDINARY.</em></h2>
         <div className="contact-bottom">
           <p>“Every great brand starts with a bold idea.”</p>
@@ -316,7 +316,7 @@ function Contact() {
             <span>SOCIAL <b>TO BE ADDED</b></span>
           </div>
         </div>
-        <p className="contact-name">HEO JI YOU<span> · CREATIVE BRAND MARKETER</span></p>
+        <p className="contact-name">HEO JIYOU<span> · CREATIVE BRAND MARKETER</span></p>
       </div>
     </section>
   );

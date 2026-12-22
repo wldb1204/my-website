@@ -1,7 +1,7 @@
 const commons = "https://thumb.wikimedia.org/wikipedia/commons/thumb";
 
 export const profile = {
-  name: "HEO JI YOU",
+  name: "HEO JIYOU",
   koreanName: "허지유",
   age: "18",
   position: "BRAND MARKETER",

@@ -67,8 +67,8 @@ export default function App() {
 
   useEffect(() => {
     document.title = isProjectPage
-      ? `${project.title} — HEO JI YOU`
-      : "HEO JI YOU — Creative Brand Marketer";
+      ? `${project.title} — HEO JIYOU`
+      : "HEO JIYOU — Creative Brand Marketer";
   }, [isProjectPage, project]);
 
   return (

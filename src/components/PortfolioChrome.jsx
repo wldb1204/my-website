@@ -34,7 +34,7 @@ export function IntroLoader() {
   return (
     <div className={`intro-loader${leaving ? " intro-loader-leave" : ""}`} role="status" aria-label="Loading portfolio">
       <div className="loader-copy">
-        <span className="loader-name">HEO JI YOU</span>
+        <span className="loader-name">HEO JIYOU</span>
         <span className="loader-role">CREATIVE BRAND MARKETER</span>
         <span className="loader-line" aria-hidden="true" />
       </div>
@@ -96,7 +96,7 @@ export function Header({ isProjectPage }) {
 
   return (
     <header className={`site-header${scrolled || isProjectPage ? " is-scrolled" : ""}${menuOpen ? " menu-is-open" : ""}`}>
-      <a className="wordmark" href="#top" onClick={closeMenu} aria-label="HEO JI YOU, home">HJY<span>.</span></a>
+      <a className="wordmark" href="#top" onClick={closeMenu} aria-label="HEO JIYOU, home">HJY<span>.</span></a>
       <button
         className="menu-toggle"
         type="button"
@@ -129,9 +129,9 @@ export function Footer() {
   return (
     <footer className="site-footer">
       <a className="wordmark footer-mark" href="#top">HJY<span>.</span></a>
-      <p>HEO JI YOU. <span>CREATIVE BRAND MARKETER.</span></p>
+      <p>HEO JIYOU. <span>CREATIVE BRAND MARKETER.</span></p>
       <a className="back-top" href="#top">BACK TO TOP <span aria-hidden="true">↑</span></a>
-      <small className="footer-legal">PORTFOLIO 2026 · © 2026 HEO JI YOU. ALL RIGHTS RESERVED.</small>
+      <small className="footer-legal">PORTFOLIO 2026 · © 2026 HEO JIYOU. ALL RIGHTS RESERVED.</small>
       <div className="image-credits">
         <span>IMAGE CREDITS — CC BY-SA 4.0:</span>{" "}
         {imageCredits.map((credit, index) => (
